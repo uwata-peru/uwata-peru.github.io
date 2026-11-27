@@ -4,8 +4,6 @@ Web (y futura app) de **turismo comunitario en las comunidades ribereñas de Lor
 
 El viajero descubre las comunidades en un mapa, solicita su visita por WhatsApp, siembra un árbol durante el viaje y, desde su país, sigue viéndolo crecer con su código QR.
 
-👉 **Web:** https://uwata-peru.github.io
-
 > ⚠️ Las comunidades marcadas como "ejemplo", los precios, los cuidadores y el número de WhatsApp son datos de ejemplo. Las fotos de las comunidades son imágenes referenciales hechas con IA; se reemplazarán por fotos reales.
 
 ## Qué tiene

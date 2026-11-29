@@ -78,8 +78,9 @@ Después de cada paso: mostrar el resultado y esperar aprobación.
 
 - 2026-11-29: **Publicación:** en un **repositorio nuevo** de GitHub solo para Max (ej. `aprendiendoconmax.github.io`), gratis con GitHub Pages. Max lo crea; luego se agrega a la sesión. Dominio propio: más adelante.
 - 2026-11-29: **Cuentas de alumnos:** entrar con **Google** usando **Firebase** (plan gratis). Cuenta gratis guarda el progreso; al pagar se activa **Pro** en la misma cuenta; si deja de pagar pierde lo Pro pero conserva cuenta y progreso. Al inicio, Pro se activa **a mano**.
-- 2026-11-29: **Membresía:** **un solo pago de S/ 49 por el Básico 1 completo, para siempre**. Se descartó el plan mensual (el alumno aprende en un mes y se va). Precio en dólares para extranjeros: por definir (S/ 49 ≈ USD 13–14). Pendiente decidir si se vende en preventa o al terminar las 44 clases.
-- 2026-11-29: **Pagos:** solo **Yape/Plin** al inicio; extranjeros consultan por **WhatsApp**. Otros medios (PayPal, pasarela) después.
+- 2026-11-29: **Membresía y precio:** **un solo pago de USD 19.99 por el Básico 1 completo, para siempre**. Se descartó el plan mensual (el alumno aprende en un mes y se va). Precio en soles para Perú: por ver más adelante.
+- 2026-11-29: **Público internacional:** la web es para todos los latinos. **No mencionar de qué país somos** (nada de "hecho en Perú" ni ejemplos solo peruanos en la web).
+- 2026-11-29: **Pagos:** **todavía no se cobra.** Los métodos de pago se suben en unos 2 meses, cuando esté terminado el Básico 1. Idea: empezar de frente con **PayPal** (Yape/Plin por ver). Mientras tanto, en la web el plan Pro sale con su precio y "Próximamente".
 - 2026-11-29: **Gratis con cuenta:** todos los videos + progreso + hoja de frases en PDF + **práctica completa de la Clase 1** como muestra.
 - 2026-11-29: **Audio:** voz del navegador (inglés americano) por ahora; luego se reemplaza por audios grabados por Max.
 - 2026-11-29: **Tecnología:** HTML, CSS y JavaScript simples (sin programas de pago).
@@ -87,8 +88,8 @@ Después de cada paso: mostrar el resultado y esperar aprobación.
 ## Decisiones pendientes
 
 - [ ] Nombre exacto del repositorio nuevo (lo crea Max).
-- [ ] Precio final (soles y dólares).
-- [ ] Número de Yape/Plin y WhatsApp.
+- [ ] Precio en soles para Perú (si se usa Yape/Plin).
+- [ ] Métodos de pago (PayPal, Yape/Plin) y WhatsApp de contacto: en ~2 meses.
 - [ ] Enlaces/ID de los videos de YouTube.
 - [ ] Las 14 poses de Max (PNG).
 - [ ] Crear el proyecto de Firebase con la cuenta de Google de Max (se le guiará paso a paso).

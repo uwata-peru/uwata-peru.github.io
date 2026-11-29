@@ -78,7 +78,7 @@ Después de cada paso: mostrar el resultado y esperar aprobación.
 
 - 2026-11-29: **Publicación:** en un **repositorio nuevo** de GitHub solo para Max (ej. `aprendiendoconmax.github.io`), gratis con GitHub Pages. Max lo crea; luego se agrega a la sesión. Dominio propio: más adelante.
 - 2026-11-29: **Cuentas de alumnos:** entrar con **Google** usando **Firebase** (plan gratis). Cuenta gratis guarda el progreso; al pagar se activa **Pro** en la misma cuenta; si deja de pagar pierde lo Pro pero conserva cuenta y progreso. Al inicio, Pro se activa **a mano**.
-- 2026-11-29: **Membresía:** **pago único por nivel** (ej. Básico 1 completo para siempre). Precio por definir. Sugerencia dada (no decidida): lanzamiento S/ 39–49 (≈ USD 9.99), regular S/ 59–69 (≈ USD 14.99). Mostrar precio en soles y dólares.
+- 2026-11-29: **Membresía:** **un solo pago de S/ 49 por el Básico 1 completo, para siempre**. Se descartó el plan mensual (el alumno aprende en un mes y se va). Precio en dólares para extranjeros: por definir (S/ 49 ≈ USD 13–14). Pendiente decidir si se vende en preventa o al terminar las 44 clases.
 - 2026-11-29: **Pagos:** solo **Yape/Plin** al inicio; extranjeros consultan por **WhatsApp**. Otros medios (PayPal, pasarela) después.
 - 2026-11-29: **Gratis con cuenta:** todos los videos + progreso + hoja de frases en PDF + **práctica completa de la Clase 1** como muestra.
 - 2026-11-29: **Audio:** voz del navegador (inglés americano) por ahora; luego se reemplaza por audios grabados por Max.

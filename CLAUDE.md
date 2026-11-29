@@ -76,7 +76,7 @@ Después de cada paso: mostrar el resultado y esperar aprobación.
 
 ## Decisiones tomadas
 
-- 2026-11-29: **Publicación:** en un **repositorio nuevo** de GitHub solo para Max (ej. `aprendiendoconmax.github.io`), gratis con GitHub Pages. Max lo crea; luego se agrega a la sesión. Dominio propio: más adelante.
+- 2026-11-29: **Publicación:** en un **repositorio nuevo** de GitHub solo para Max (ej. `aprendiendoconmax.github.io`), gratis con GitHub Pages. Max lo crea; luego se agrega a la sesión. **Dominio propio .com** (USD 10–15 al año aprox.): sí se comprará, cuando lance o antes; se conecta a GitHub Pages para que no se vea "github" en la dirección. Max entendió que el .com es solo el nombre y GitHub la "casa" gratis.
 - 2026-11-29: **Cuentas de alumnos:** entrar con **Google** usando **Firebase** (plan gratis). Cuenta gratis guarda el progreso; al pagar se activa **Pro** en la misma cuenta; si deja de pagar pierde lo Pro pero conserva cuenta y progreso. Al inicio, Pro se activa **a mano**.
 - 2026-11-29: **Membresía y precio:** **un solo pago de USD 19.99 por el Básico 1 completo, para siempre**. Se descartó el plan mensual (el alumno aprende en un mes y se va). Precio en soles para Perú: por ver más adelante.
 - 2026-11-29: **Público internacional:** la web es para todos los latinos. **No mencionar de qué país somos** (nada de "hecho en Perú" ni ejemplos solo peruanos en la web).

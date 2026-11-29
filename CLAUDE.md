@@ -60,17 +60,35 @@
 4. **Página de planes:** con espacios para completar.
 5. **Una clase completa de ejemplo: Clase 1 – El alfabeto**, con todos sus ejercicios, que sirva de **modelo** para las demás.
 
-## Decisiones pendientes (preguntar antes de avanzar)
+## Plan aprobado (2026-11-29)
 
-- [ ] Dónde publicar la web (hosting) y dirección/dominio.
-- [ ] Cómo proteger el material de pago (códigos de acceso, cuentas de usuario, etc.).
-- [ ] Planes y precios.
-- [ ] Número de Yape/Plin y WhatsApp para pedir acceso.
-- [ ] Audio de pronunciación (grabado por Max o voz del navegador).
-- [ ] Enlaces/ID de los videos de YouTube.
+1. Decisiones importantes ✅
+2. Base de la web (colores, letras, menú, pie, mobile first) → mostrar captura en celular
+3. Inicio
+4. Página del curso (camino de progreso; lista de clases en un solo archivo fácil de editar)
+5. Plantilla de clase
+6. Clase 1 completa → **primero pasar el contenido en texto para que Max lo revise**, luego armarlo
+7. PDFs de la Clase 1 (resumen, frases, examen)
+8. Página de planes (Yape/Plin + WhatsApp)
+9. Revisión en celular y computadora, publicación y guía para editar
+
+Después de cada paso: mostrar el resultado y esperar aprobación.
 
 ## Decisiones tomadas
 
-_(Anotar aquí cada decisión aprobada, con fecha.)_
+- 2026-11-29: **Publicación:** en un **repositorio nuevo** de GitHub solo para Max (ej. `aprendiendoconmax.github.io`), gratis con GitHub Pages. Max lo crea; luego se agrega a la sesión. Dominio propio: más adelante.
+- 2026-11-29: **Cuentas de alumnos:** entrar con **Google** usando **Firebase** (plan gratis). Cuenta gratis guarda el progreso; al pagar se activa **Pro** en la misma cuenta; si deja de pagar pierde lo Pro pero conserva cuenta y progreso. Al inicio, Pro se activa **a mano**.
+- 2026-11-29: **Membresía:** **pago único por nivel** (ej. Básico 1 completo para siempre). Precio por definir. Sugerencia dada (no decidida): lanzamiento S/ 39–49 (≈ USD 9.99), regular S/ 59–69 (≈ USD 14.99). Mostrar precio en soles y dólares.
+- 2026-11-29: **Pagos:** solo **Yape/Plin** al inicio; extranjeros consultan por **WhatsApp**. Otros medios (PayPal, pasarela) después.
+- 2026-11-29: **Gratis con cuenta:** todos los videos + progreso + hoja de frases en PDF + **práctica completa de la Clase 1** como muestra.
+- 2026-11-29: **Audio:** voz del navegador (inglés americano) por ahora; luego se reemplaza por audios grabados por Max.
+- 2026-11-29: **Tecnología:** HTML, CSS y JavaScript simples (sin programas de pago).
 
-- 2026-11-29: Se creó este archivo. Aún no se construye nada; esperando aprobación del plan.
+## Decisiones pendientes
+
+- [ ] Nombre exacto del repositorio nuevo (lo crea Max).
+- [ ] Precio final (soles y dólares).
+- [ ] Número de Yape/Plin y WhatsApp.
+- [ ] Enlaces/ID de los videos de YouTube.
+- [ ] Las 14 poses de Max (PNG).
+- [ ] Crear el proyecto de Firebase con la cuenta de Google de Max (se le guiará paso a paso).

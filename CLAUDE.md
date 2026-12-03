@@ -1,6 +1,6 @@
-# CLAUDE.md – Memoria del proyecto "Aprendiendo con Max"
+# CLAUDE.md – Memoria del proyecto Memoteca ("Aprendiendo con Max")
 
-> Léelo al inicio de cada sesión. Resume qué es el proyecto, qué se decidió y cómo trabajar con Max (el dueño del proyecto).
+> Léelo al inicio de cada sesión. Resume qué es el proyecto, qué se decidió y cómo trabajar con el dueño del proyecto.
 
 ## Cómo trabajar conmigo (reglas)
 
@@ -16,9 +16,11 @@
 
 - La carpeta **`vive/`** es la web de **Uwata** (turismo comunitario en Loreto). Es OTRO proyecto: **no tocarla** salvo que lo pida.
 - El `README.md` de la raíz describe Uwata.
-- Dónde vivirá "Aprendiendo con Max" (en este repo o en uno nuevo, carpeta, dominio) está **por decidir**.
+- La web de Memoteca irá en un **repositorio nuevo** (ver "Decisiones tomadas"). Este CLAUDE.md se mudará allá.
 
 ## El proyecto
+
+**Marca: Memoteca** (Memo + biblioteca). Marca abierta para varios proyectos/cursos; el inglés es el primero. Max es el personaje guía del curso de inglés.
 
 **"Aprendiendo con Max"**: canal de YouTube + página web para aprender **inglés desde cero, en español**, para jóvenes y adultos latinos.
 - Se enseña **inglés americano**. Cuando el británico sea distinto, se menciona como dato dentro de la clase.
@@ -28,8 +30,7 @@
 - **Web:** las mismas clases (videos de YouTube insertados) **+ material de práctica de pago**:
   diálogos, ejercicios para completar, alternativas, juegos, hoja resumen en PDF imprimible, hoja de frases y examen por tema (online o PDF imprimible).
 - **Una cosa gratis** en la web para atraer usuarios (por ejemplo, la hoja de frases en PDF).
-- **Pagos al inicio:** Yape/Plin con acceso manual. Más adelante, pasarela automática.
-- **Planes y precios: aún no definidos** → dejar espacios para completarlos.
+- **Pagos y precio:** ver "Decisiones tomadas" (USD 19.99 pago único; todavía no se cobra).
 
 ### Personaje y marca
 - **Max:** personaje 3D estilo película animada, joven latino de cabello negro rizado, piel morena, polera verde con una "M" blanca, mochila amarilla, jeans azul oscuro y zapatillas blancas. Alegre y cercano: *"aprendemos juntos"*.
@@ -67,7 +68,7 @@
 3. Inicio
 4. Página del curso (camino de progreso; lista de clases en un solo archivo fácil de editar)
 5. Plantilla de clase
-6. Clase 1 completa → **primero pasar el contenido en texto para que Max lo revise**, luego armarlo
+6. Clase 1 completa → **primero pasar el contenido en texto para que el dueño lo revise**, luego armarlo
 7. PDFs de la Clase 1 (resumen, frases, examen)
 8. Página de planes (Yape/Plin + WhatsApp)
 9. Revisión en celular y computadora, publicación y guía para editar
@@ -76,20 +77,23 @@ Después de cada paso: mostrar el resultado y esperar aprobación.
 
 ## Decisiones tomadas
 
-- 2026-11-29: **Publicación:** en un **repositorio nuevo** de GitHub solo para Max (ej. `aprendiendoconmax.github.io`), gratis con GitHub Pages. Max lo crea; luego se agrega a la sesión. **Dominio propio .com** (USD 10–15 al año aprox.): sí se comprará, cuando lance o antes; se conecta a GitHub Pages para que no se vea "github" en la dirección. Max entendió que el .com es solo el nombre y GitHub la "casa" gratis.
+- 2026-11-29: **Publicación:** en un **repositorio nuevo** de GitHub solo para Memoteca (ej. `memoteca`), gratis con GitHub Pages. El dueño lo crea; luego se agrega a la sesión. **Dominio propio .com** (ej. memoteca.com, por verificar) (USD 10–15 al año aprox.): sí se comprará, cuando lance o antes; se conecta a GitHub Pages para que no se vea "github" en la dirección. El dueño entendió que el .com es solo el nombre y GitHub la "casa" gratis.
 - 2026-11-29: **Cuentas de alumnos:** entrar con **Google** usando **Firebase** (plan gratis). Cuenta gratis guarda el progreso; al pagar se activa **Pro** en la misma cuenta; si deja de pagar pierde lo Pro pero conserva cuenta y progreso. Al inicio, Pro se activa **a mano**.
 - 2026-11-29: **Membresía y precio:** **un solo pago de USD 19.99 por el Básico 1 completo, para siempre**. Se descartó el plan mensual (el alumno aprende en un mes y se va). Precio en soles para Perú: por ver más adelante.
 - 2026-11-29: **Público internacional:** la web es para todos los latinos. **No mencionar de qué país somos** (nada de "hecho en Perú" ni ejemplos solo peruanos en la web).
 - 2026-11-29: **Pagos:** **todavía no se cobra.** Los métodos de pago se suben en unos 2 meses, cuando esté terminado el Básico 1. Idea: empezar de frente con **PayPal** (Yape/Plin por ver). Mientras tanto, en la web el plan Pro sale con su precio y "Próximamente".
 - 2026-11-29: **Gratis con cuenta:** todos los videos + progreso + hoja de frases en PDF + **práctica completa de la Clase 1** como muestra.
-- 2026-11-29: **Audio:** voz del navegador (inglés americano) por ahora; luego se reemplaza por audios grabados por Max.
+- 2026-11-29: **Audio:** voz del navegador (inglés americano) por ahora; luego se reemplaza por audios grabados por el dueño.
 - 2026-11-29: **Tecnología:** HTML, CSS y JavaScript simples (sin programas de pago).
+
+- 2026-12-03: **Marca: Memoteca.** Se descartaron nombres atados al inglés (el dueño quiere hacer más proyectos con la misma marca). Ojo: en España "memo" = tonto; para Latinoamérica no es problema.
 
 ## Decisiones pendientes
 
-- [ ] Nombre exacto del repositorio nuevo (lo crea Max).
+- [ ] Nombre del curso dentro de la marca (¿"Memoteca · Aprendiendo con Max"?) y del canal de YouTube.
+- [ ] Revisar si memoteca.com está libre; crear el repositorio nuevo (lo crea el dueño).
 - [ ] Precio en soles para Perú (si se usa Yape/Plin).
 - [ ] Métodos de pago (PayPal, Yape/Plin) y WhatsApp de contacto: en ~2 meses.
 - [ ] Enlaces/ID de los videos de YouTube.
 - [ ] Las 14 poses de Max (PNG).
-- [ ] Crear el proyecto de Firebase con la cuenta de Google de Max (se le guiará paso a paso).
+- [ ] Crear el proyecto de Firebase con la cuenta de Google del dueño (se le guiará paso a paso).
